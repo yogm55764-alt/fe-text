@@ -1,5 +1,5 @@
 // 基本情報技術者 合格テキスト：オフライン用のキャッシュ
-const CACHE = "fe-text-v1";
+const CACHE = "fe-text-v2";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
